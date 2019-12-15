@@ -12,18 +12,15 @@ poetry install
 # Run django tests
 
 ```
-cd django-controlled-vocabulary
-poetry shell
 cd tests
-./manage.py test controlled_vocabulary
+poetry run python manage.py test controlled_vocabulary
 ```
 
 # Run django testing app
 
 ```
-cd django-controlled-vocabulary
-poetry shell
 cd tests
+poetry shell
 ./manage.py migrate
 ./manage.py vocab init
 ./manage.py runserver 0:8000
