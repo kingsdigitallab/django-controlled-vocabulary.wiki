@@ -1,4 +1,4 @@
-# On-off set up
+# pre-requisites
 
 ## Install Poetry
 
