@@ -1,1 +1,2 @@
-Welcome to the django-controlled-vocabulary wiki!
+[Development Environment](../Development-Environment)
+
