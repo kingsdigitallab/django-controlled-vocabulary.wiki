@@ -13,7 +13,7 @@ sudo pip install "poetry<1"
 
 ### OR in its own virtual environment
 
-Preferred solution as it's more isolated. But you'll need to remember to enter the environment with `source .venv/bin/activate` before you can call poetry.
+Preferred solution as it's more isolated. But you'll need to remember to enter the environment with `source .venv/bin/activate` before you can call poetry. Another advantage is this approach is that you can omit to prefix all your calls to python and its tools with `poetry run ` (see other sections below).
 
 ```
 cd django-controlled-vocabulary
@@ -34,6 +34,12 @@ poetry install
 ```
 cd tests
 poetry run python manage.py test controlled_vocabulary
+```
+
+To check code coverage of the tests:
+```
+poetry run coverage run --include "*controlled_vocabulary*" tests/manage.py test controlled_vocabulary
+poetry run coverage report
 ```
 
 # Run Django testing app
